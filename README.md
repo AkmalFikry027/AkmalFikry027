@@ -50,13 +50,6 @@ I'm a curious and results-driven developer who loves building practical tools, d
 
 ---
 
-Thanks for dropping by — I’m always excited to collaborate, help, and learn together. If you want, I can now:
-- Personalize this README with your exact info,
-- Add dynamic GitHub stats and project cards,
-- Or create/commit this file directly into a repository (tell me which one).
-
-Let's make your profile stand out!
-
 <!--
 **AkmalFikry027/AkmalFikry027** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
