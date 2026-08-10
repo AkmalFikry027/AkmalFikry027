@@ -1,9 +1,9 @@
 <h1 align="center">Hi 👋, I'm Akmal Fikry</h1>
 
-<h3 align="center">AI & Data Science Undergraduate | AI Engineer | ML Enthusiast</h3>
+<h3 align="center">AI Undergraduate | AI Engineer | ML Enthusiast</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2EA3F2&center=true&vCenter=true&width=600&lines=AI+Engineer;Data+Science+Undergraduate;Machine+Learning+Enthusiast;Generative+AI+%26+AI+Agents+Builder;Backend+Developer" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2EA3F2&center=true&vCenter=true&width=600&lines=AI+Engineer;AI+Undergraduate;Machine+Learning+Enthusiast;Generative+AI+%26+AI+Agents+Builder;Backend+Developer" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -21,8 +21,8 @@
 
 👨‍💻 About Me
 
-- 🎓 Currently studying BSc (Hons) in Information Technology – Data Science / Artificial Intelligence at SLIIT
-- 🤖 Interested in Machine Learning, Generative AI, AI Agents, and Large Language Models (LLMs)
+- 🎓 Currently studying BSc (Hons) in Information Technology – Artificial Intelligence at SLIIT
+- 🤖 Interested in Machine Learning, Generative AI, AI Agents, and Large Language Models (LLMs),Google Cloud
 - 🧠 Building multi-agent AI systems using Google ADK, Gemini, LangChain, and LangGraph
 - ☁️ Exploring Cloud AI, MLOps, and Vertex AI for scalable AI solutions
 - 💻 Developing backend systems and REST APIs alongside AI/ML pipelines
