@@ -148,30 +148,30 @@
 A multi-agent AI system that automates hospital discharge planning workflows using Google ADK and multiple specialized agents to coordinate follow-up appointments, medication reminders, drug-interaction checking, and family notifications.
 
 Technologies: Google ADK, Gemini, MCP, Docker, Terraform, Google Cloud
-GitHub: care-coordinator-agent
+GitHub: https://github.com/AkmalFikry027/care-coordinator-agent.git
 
 <table>
   <tr>
     <td width="50%">
 
-🚗 AI Integrated Vehicle Sale and Rental System A vehicle sale and rental platform integrating AI/ML functionality into business workflows. Tech: Python, Machine Learning, REST APIs, Databases GitHub: YOUR_LINK_HERE
+🚗 AI Integrated Vehicle Sale and Rental System A vehicle sale and rental platform integrating AI/ML functionality into business workflows. Tech: Python, Machine Learning, REST APIs, Databases GitHub: https://github.com/AkmalFikry027/AI-Powered-Vehicle-Sale-and-Rental-System.git
 
     </td>
     <td width="50%">
 
-🎫 Customer Agent Assist Classifies customer support tickets and identifies urgent tickets using an SVM model. Result: ~94% precision for urgent ticket classification GitHub: YOUR_LINK_HERE
+🎫 An autonomous, personalized STEM tutoring assistant that provides Socratic, step-by-step guidance in Python programming and algebra. Tech: Gemini API Key, Fast Python package manager, Python GitHub: https://github.com/AkmalFikry027/Adaptive-STEM-Tutor-AI.git
 
     </td>
   </tr>
   <tr>
     <td width="50%">
 
-✈️ Twitter US Airline Sentiment Analysis Sentiment analysis of US airline tweets using Logistic Regression. Result: ~77.36% accuracy, ~76.16% weighted F1 GitHub: YOUR_LINK_HERE
+✈️ Twitter US Airline Sentiment Analysis Sentiment analysis of US airline tweets using Logistic Regression. Result: ~77.36% accuracy, ~76.16% weighted F1 GitHub: (https://www.kaggle.com/models/akmal11941/sentiment-analysis-model)
 
     </td>
     <td width="50%">
 
-🌍 Disaster Information Extraction & Alert Agent An AI agent that extracts disaster-related information and generates alerts from external sources. Tech: LangChain, Gemini, LangGraph, SerpAPI, USGS GitHub: YOUR_LINK_HERE
+🌍 Disaster Information Extraction & Alert Agent An AI agent that extracts disaster-related information and generates alerts from external sources. Tech: LangChain, Gemini, LangGraph, SerpAPI, USGS GitHub: https://github.com/AkmalFikry027/SalaamCompassProject.git
 
     </td>
   </tr>
@@ -247,8 +247,8 @@ After the workflow runs once, embed the generated SVG here using:
 - 👥 Member, IEEE Computer Society Student Branch Chapter of SLIIT
 - 🙋 IEEE Volunteer
 - 🧭 Coordination Team Leader
-- 📋 Assistant Secretary
-- 🎯 Team Lead, IEEE SLIIT Executive Committee
+- 📋 Member @American Spaces (U.S. Embassy Sri Lanka)
+- 🎯 Coordination Team Lead, IEEE SLIIT Executive Committee
 - ⏱️ Organized the 24-hour IEEE SLIIT Xtreme Contest
 
 <br/>
