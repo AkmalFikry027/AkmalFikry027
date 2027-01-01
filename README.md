@@ -21,35 +21,32 @@
 
 <br/>
 
-👨‍💻 About Me
+### 👨‍💻 About Me
 
 - 🎓 Currently studying BSc (Hons) in Information Technology – Artificial Intelligence at SLIIT
-- 🤖 Interested in Machine Learning, Generative AI, AI Agents, and Large Language Models (LLMs),Google Cloud
+- 🤖 Interested in Machine Learning, Generative AI, AI Agents, and Large Language Models (LLMs)
 - 🧠 Building multi-agent AI systems using Google ADK, Gemini, LangChain, and LangGraph
 - ☁️ Exploring Cloud AI, MLOps, and Vertex AI for scalable AI solutions
 - 💻 Developing backend systems and REST APIs alongside AI/ML pipelines
-- 🚀 Goal: To grow into a well-rounded AI Engineer who can design, build, and deploy real-world intelligent systems
+- 🚀 Goal: to grow into a well-rounded AI Engineer who can design, build, and deploy real-world intelligent systems
 
 <br/>
 
-🌱 Currently Learning
+### 🌱 Currently Learning
 
 <p align="left"> 
-  <img src="https://img.shields.io/badge/Generative%20AI-black?style=flat-square" />
+  <img src="https://img.shields.io/badge/Computer%20Vision-black?style=flat-square" />
+  <img src="https://img.shields.io/badge/YOLO%20%26%20Roboflow-black?style=flat-square" />
+  <img src="https://img.shields.io/badge/FastAPI-black?style=flat-square" />
+  <img src="https://img.shields.io/badge/LangChain-black?style=flat-square" />
   <img src="https://img.shields.io/badge/AI%20Agents-black?style=flat-square" />
-  <img src="https://img.shields.io/badge/Google%20ADK-black?style=flat-square" />
-  <img src="https://img.shields.io/badge/Gemini-black?style=flat-square" />
   <img src="https://img.shields.io/badge/Vertex%20AI-black?style=flat-square" />
   <img src="https://img.shields.io/badge/MLOps-black?style=flat-square" />
-  <img src="https://img.shields.io/badge/LLM%20Applications-black?style=flat-square" />
-  <img src="https://img.shields.io/badge/Cloud%20AI-black?style=flat-square" />
-  <img src="https://img.shields.io/badge/ASP.NET%20Core-black?style=flat-square" />
-  <img src="https://img.shields.io/badge/REST%20API%20Architecture-black?style=flat-square" />
 </p>
 
 <br/>
 
-🛠️ Tech Stack
+### 🛠️ Tech Stack
 
 <details open>
   <summary><b>Languages</b></summary>
@@ -90,7 +87,7 @@
     <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
     <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
     <img src="https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
-    <img src="https://img.shields.io/badge/REST%20APIs-005571?style=for-the-badge&logo=fastapi&logoColor=white" />
+    <img src="https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi&logoColor=white" />
     <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" />
   </p>
 </details>
@@ -135,29 +132,41 @@
 
 <br/>
 
-🚀 Featured Projects
+### 🚀 Featured Projects
 
-🌟 CareCoordinator Agent — Featured Project
+**🌟 CareCoordinator Agent**
+A multi-agent AI system that automates hospital discharge planning — coordinating follow-up appointments, medication reminders, and drug-interaction checks — using Google ADK, an orchestrator + 3 specialised sub-agents, and an MCP server, with a security checkpoint for PII redaction and prompt-injection detection.
+`Google ADK · Gemini · MCP · Docker · Terraform · Google Cloud`
+🔗 https://github.com/AkmalFikry027/care-coordinator-agent
 
-A multi-agent AI system that automates hospital discharge planning workflows using Google ADK and multiple specialized agents to coordinate follow-up appointments, medication reminders, drug-interacti[...] 
+**🎓 Adaptive STEM Tutor AI**
+A Socratic-method tutoring assistant for Python programming and algebra, built as a multi-agent system (tutor, assessment, retrieval agents) with Google ADK, an adaptive-difficulty engine, and an MCP server exposing curriculum and grading tools to clients.
+`Google ADK · Gemini · MCP`
+🔗 https://github.com/AkmalFikry027/Adaptive-STEM-Tutor-AI
 
-Technologies: Google ADK, Gemini, MCP, Docker, Terraform, Google Cloud
-GitHub: https://github.com/AkmalFikry027/care-coordinator-agent.git
+**🔌 MCP Claude CLI Chat Assistant**
+A command-line chat assistant built directly on the Model Context Protocol — implements both an MCP client and server (tools, resources, and prompts) wired to the Claude API, with test coverage.
+`Python · MCP (client + server) · Claude API`
+🔗 https://github.com/AkmalFikry027/mcp-claude-cli-chat
+
+**🛰️ Terra Signal / SAT-SCOPE** — 🏆 *3rd Place, Anuradhapura Zone, NASA Space Apps Challenge 2026*
+Earth-observation dashboard turning NASA POWER historical climate data (2011–2025, 615 global grid points) into interactive maps and multivariate anomaly detection across temperature, rainfall, and soil moisture. Built with a team; my contribution was the ML anomaly-detection pipeline (IsolationForest, LocalOutlierFactor, One-Class SVM).
+`Python · Scikit-learn · FastAPI · React`
+🔗 https://github.com/sarujan-p/terra-signal
 
 <table>
   <tr>
-    <td width="50%">🚗 AI Integrated Vehicle Sale and Rental System — A vehicle sale and rental platform integrating AI/ML functionality into business workflows.<br/>Tech: Python, Machine Learning, REST APIs, Databases</td>
-    <td width="50%">🎫 An autonomous, personalized STEM tutoring assistant that provides Socratic, step-by-step guidance in Python programming and algebra.<br/>Tech: Gemini API Key, Fast Python package manager, Python</td>
+    <td width="50%">🌍 <b>Disaster Information Extraction & Alert Agent</b> — Prototype agent pipeline (LangChain, Gemini, LangGraph) designed to extract disaster information from sources like SerpAPI and USGS and draft alert messages.<br/>🔗 <a href="https://github.com/AkmalFikry027/Alert-Report-Generator-Agent">Repo</a></td>
+    <td width="50%">✈️ <b>Twitter US Airline Sentiment Analysis</b> — Sentiment analysis of US airline tweets using Logistic Regression. Result: ~77.4% accuracy, ~76.2% weighted F1.<br/>🔗 <a href="https://www.kaggle.com/akmal11941">Kaggle</a></td>
   </tr>
   <tr>
-    <td width="50%">✈️ Twitter US Airline Sentiment Analysis — Sentiment analysis of US airline tweets using Logistic Regression. Result: ~77.36% accuracy, ~76.16% weighted F1<br/>Kaggle: https://www.kaggle.com/akmal11941</td>
-    <td width="50%">🌍 Disaster Information Extraction & Alert Agent — An AI agent that extracts disaster-related information and generates alerts from external sources.<br/>Tech: LangChain, Gemini, LangGraph, SerpAPI, USGS</td>
+    <td colspan="2">🚗 <b>Vehicle Review Sentiment Classifier</b> — ML model that classifies car reviews as positive, neutral, or negative, served through a Flask web app.<br/><i>Tech: Python, Scikit-learn (SVM), Flask, NLP</i><br/>🔗 <a href="https://github.com/AkmalFikry027/AI-Powered-Vehicle-Sale-and-Rental-System">Repo</a></td>
   </tr>
 </table>
 
 <br/>
 
-📊 GitHub Statistics
+### 📊 GitHub Statistics
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=AkmalFikry027&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" height="165"/>
@@ -170,18 +179,18 @@ GitHub: https://github.com/AkmalFikry027/care-coordinator-agent.git
 
 <br/>
 
-📈 Contribution Graph
+### 📈 Contribution Graph
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=AkmalFikry027&theme=tokyo-night&hide_border=true" alt="Contribution Graph" />
 </p>
 
-<!-- README MAINTENANCE NOTES: 1. SOCIAL LINKS: Replace the following placeholders with your real URLs: - YOUR_LINKEDIN_URL_HERE → your LinkedIn profile URL - YOUR_PORTFOLIO_URL_HERE → your person... -->
-
 <br/>
 
-🏆 Achievements & Certifications
+### 🏆 Achievements & Certifications
 
+- 🛰️ 3rd Place, Anuradhapura Zone — NASA Space Apps Challenge 2026 (Team Terra Signal)
+- ✅ Anthropic Claude Forward Deployed Engineer Path
 - ✅ Engineer Data for Predictive Modeling with BigQuery ML
 - ✅ Deploy Multi-Agent Architectures
 - ✅ SLIIT AI Buildathon Participant
@@ -189,18 +198,15 @@ GitHub: https://github.com/AkmalFikry027/care-coordinator-agent.git
 
 <br/>
 
-🤝 Experience / Community
+### 🤝 Experience / Community
 
+- 🎯 Coordination Team Lead, IEEE Computer Society Student Branch Chapter of SLIIT — led a 4-person team organizing the 24-hour IEEE SLIIT Xtreme Contest for 200+ participants
 - 👥 Member, IEEE Computer Society Student Branch Chapter of SLIIT
-- 🙋 IEEE Volunteer
-- 🧭 Coordination Team Leader
-- 📋 Member @American Spaces (U.S. Embassy Sri Lanka)
-- 🎯 Coordination Team Lead, IEEE SLIIT Executive Committee
-- ⏱️ Organized the 24-hour IEEE SLIIT Xtreme Contest
+- 📋 Member @ American Spaces (U.S. Embassy Sri Lanka)
 
 <br/>
 
-📫 Connect With Me
+### 📫 Connect With Me
 
 <p align="center">
   <a href="https://www.linkedin.com/in/akmal-fikry-357b4a321/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
